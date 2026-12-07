@@ -1,0 +1,51 @@
+company_name,domain,vendor,service_category,processed_in,auth_label,hosting_platform,primary_cloud,dora_label,status,source
+Repl,repl.it,Anthropic,Cloud and SaaS,Global,Enterprise Companies,,Microsoft Azure,Global Trust Disclosed,listed,https://replit.com/subprocessors
+Flipsnack,flipsnack.com,Anthropic,AI and LLM,United States,Enterprise Companies,Flipsnackserver,Amazon Web Services,Global Trust Disclosed,listed,https://legal.flipsnack.com/flipsnack-sub-processors
+ElevenLabs,elevenlabs.io,Anthropic,AI and LLM,United States,Enterprise Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://compliance.elevenlabs.io/subprocessors
+Algolia,algolia.com,Anthropic,AI and LLM,United States,Enterprise Companies,Google Cloud,Amazon Web Services,Global Trust Disclosed,listed,https://www.algolia.com/policies/infrastructure-and-sub-processors
+Writesonic,writesonic.com,Anthropic,AI and LLM,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://writesonic.com/legal/dpa
+krisp.ai,krisp.ai,Anthropic,AI and LLM,United States,Enterprise Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://trust.krisp.ai/subprocessors
+Easy Peasy.AI,easy-peasy.ai,Anthropic,AI and LLM,United States,Enterprise Companies,Cloudflare,Cloudflare,Global Trust Disclosed,listed,https://easy-peasy.ai/es/sub-processors
+Geckoboard,geckoboard.com,Anthropic,AI and LLM,United States,High Authority Companies,Amazon S3,Anthropic,Global Trust Disclosed,listed,https://www.geckoboard.com/legal/subprocessors/
+Plutio,plutio.com,Anthropic,AI and LLM,United States,High Authority Companies,Vercel,Amazon Web Services,Global Trust Disclosed,listed,https://www.plutio.com/legal/sub-processors
+Precisely,precisely.com,Anthropic,AI and LLM,United States,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://www.precisely.com/legal/licensing/list-of-sub-processors/
+GrowthBook,growthbook.io,Anthropic,AI and LLM,United States,High Authority Companies,Vercel,Amazon Web Services,Global Trust Disclosed,listed,https://www.growthbook.io/legal/subprocessors
+RevenueCat,revenuecat.com,Anthropic,AI and LLM,United States,High Authority Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://www.revenuecat.com/subprocessors
+Whatfix,whatfix.com,Anthropic,AI and LLM,Global,High Authority Companies,Cloudflare,Microsoft Azure,Global Trust Disclosed,listed,https://whatfix.com/support/whatfix-sub-processors/
+Denodo,denodo.com,Anthropic,AI and LLM,United States,High Authority Companies,Apache,Amazon Web Services,Global Trust Disclosed,listed,https://www.denodo.com/en/page/denodo-authorised-sub-processors
+Metabase,metabase.com,Anthropic,AI and LLM,United States,High Authority Companies,GitHub Pages,Amazon Web Services,Global Trust Disclosed,listed,https://www.metabase.com/hosting/subprocessors
+Okendo,okendo.io,Anthropic,AI and LLM,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://okendo.io/legal-merchants/sub-processors/
+Axle Energy,axle.energy,Anthropic,AI and LLM,Global,High Authority Companies,Vercel,Google Cloud,Global Trust Disclosed,listed,https://www.axle.energy/legal/subprocessors
+Heliumdev,heliumdev.com,Anthropic,AI and LLM,Global,High Authority Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://heliumdev.com/subprocessors
+Instatus,instatus.com,Anthropic,AI and LLM,United States,High Authority Companies,Vercel,Amazon Web Services,Global Trust Disclosed,listed,https://instatus.com/he/policies/subprocessors
+Loadmill,loadmill.com,Anthropic,AI and LLM,Global,High Authority Companies,Cloudflare,Anthropic,Global Trust Disclosed,listed,https://www.loadmill.com/subprocessors
+Nocodb,nocodb.com,Anthropic,AI and LLM,United States,High Authority Companies,Netlify,Amazon Web Services,Global Trust Disclosed,listed,https://nocodb.com/docs/legal/subprocessors
+Ribbon,ribbon.ai,Anthropic,AI and LLM,United States,High Authority Companies,Vercel,Amazon Web Services,Global Trust Disclosed,listed,https://www.ribbon.ai/sub-processor-list
+Spekit,spekit.com,Anthropic,AI and LLM,Global,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.spekit.com/sub-processors
+Xappex,xappex.com,Anthropic,AI and LLM,United States,High Authority Companies,Nginx,Google Cloud,Global Trust Disclosed,listed,https://www.xappex.com/knowledge-base/xappexs-sub-processors-list/
+Swvle SuperFan,swvle.com,Anthropic,AI and LLM,Global,High Authority Companies,,Amazon Web Services,Global Trust Disclosed,listed,https://www.swvle.com/subprocessors
+CaliberMind,calibermind.com,Anthropic,AI and LLM,Global,High Authority Companies,Cloudflare,Google Cloud,Global Trust Disclosed,listed,https://security.calibermind.com/subprocessors
+Tanium,tanium.com,Anthropic,AI and LLM,Global,High Authority Companies,Cloudflare,Google Cloud,Global Trust Disclosed,listed,https://kr.tanium.com/subprocessors
+Dovetail,dovetail.com,Anthropic,AI and LLM,United States,High Authority Companies,Dovetail,Amazon Web Services,Global Trust Disclosed,listed,https://trust.dovetail.com/subprocessors
+Intruder,intruder.io,Anthropic,AI and LLM,United States,High Authority Companies,Cloudflare,Google Cloud,Global Trust Disclosed,listed,https://trust.intruder.io/subprocessors
+Courier,courier.com,Anthropic,AI and LLM,United States,High Authority Companies,Vercel,Amazon Web Services,Global Trust Disclosed,listed,https://www.courier.com/subprocessors
+Dronecode,dronecode.org,Anthropic,AI and LLM,United States,High Authority Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://lists.dronecode.org/static/subprocessors
+Rootly,rootly.com,Anthropic,AI and LLM,United States,High Authority Companies,Cloudflare,Google Cloud,Global Trust Disclosed,listed,https://docs.rootly.com/configuration/subprocessors
+ScreenSteps,screensteps.com,Anthropic,AI and LLM,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://trust.screensteps.com/subprocessors
+Simple Analytics,simpleanalytics.com,Anthropic,AI and LLM,Global,High Authority Companies,Nginx,Anthropic,Global Trust Disclosed,listed,https://www.simpleanalytics.com/subprocessors
+SOCi,soci.ai,Anthropic,AI and LLM,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.soci.ai/subprocessors/
+Tubularlabs,tubularlabs.com,Anthropic,AI and LLM,United States,High Authority Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://lp.tubularlabs.com/subprocessors
+Theori Privacy Center,theori.io,Anthropic,AI and LLM,Global,High Authority Companies,Nginx,Amazon Web Services,Global Trust Disclosed,listed,https://privacy.theori.io/ko/subprocessors.html
+CommPeak,commpeak.com,Anthropic,AI and LLM,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.commpeak.com/legal/sub-processors-list
+Evertrue,evertrue.com,Anthropic,AI and LLM,United States,High Authority Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://www.evertrue.com/subprocessors/
+Cube,cube.dev,Anthropic,AI and LLM,United States,High Authority Companies,Vercel,Amazon Web Services,Global Trust Disclosed,listed,https://trust.cube.dev/subprocessors
+Jhourney,jhourney.io,Anthropic,AI and LLM,United States,Established Companies,Cloudflare,Amazon Web Services,Global Trust Disclosed,listed,https://jhourney.io/subprocessors
+#DotMD,dotmd.co,Anthropic,AI and LLM,Global,Verified Companies,,Amazon Web Services,Global Trust Disclosed,listed,https://dotmd.co/subprocessors
+123Exec,123exec.com,Anthropic,AI and LLM,Global,Verified Companies,,Stripe,Global Trust Disclosed,listed,https://123exec.com/subprocessors.html
+247Rep,247rep.app,Anthropic,AI and LLM,United States,Verified Companies,,Anthropic,Global Trust Disclosed,listed,https://www.247rep.app/subprocessors
+Aclymate,aclymate.com,Anthropic,AI and LLM,United States,Verified Companies,,Google Cloud,Global Trust Disclosed,listed,https://aclymate.com/sub-processors
+Actable,actable.com,Anthropic,AI and LLM,Global,Verified Companies,,Google Cloud,Global Trust Disclosed,listed,https://actable.com/subprocessors
+AI Finance Team,aifinance.team,Anthropic,AI and LLM,United States,Verified Companies,,Amazon Web Services,Global Trust Disclosed,listed,https://aift.aifinance.team/legal/subprocessors
+AiPro,aipro.ro,Anthropic,AI and LLM,Global,Verified Companies,,Anthropic,Global Trust Disclosed,listed,https://ai.aipro.ro/subprocessors
+AllCode,allcode.com,Anthropic,AI and LLM,United States,Verified Companies,,Amazon Web Services,Global Trust Disclosed,listed,https://allcode.com/subprocessors/
+Allegrow,allegrow.co,Anthropic,AI and LLM,United States,Verified Companies,,Amazon Web Services,Global Trust Disclosed,listed,https://www.allegrow.co/sub-processors
